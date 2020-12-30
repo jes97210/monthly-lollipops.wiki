@@ -5,7 +5,9 @@ A plot of tasks/jobs, presented in a 3 month view. These tasks/jobs belong to pa
 # General Tasks
 
 1. Initialize skeleton file.
+
 1.1. create index.html file and add needed html elements.
+
 1.2. import d3.js
 
 2. Set up data import.
